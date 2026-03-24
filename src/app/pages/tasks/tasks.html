@@ -1,0 +1,36 @@
+<div class="tasks-page">
+
+  <h1>Tasks</h1>
+
+  <a routerLink="/add-task" class="add-task-btn">+ Add Task</a>
+
+  <table class="tasks-table">
+
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Status</th>
+        <th>Priority</th>
+        <th>Assignee</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (task of tasks; track task.title; let i = $index) {
+        <tr>
+          <td>{{ task.title }}</td>
+          <td>{{ task.status }}</td>
+          <td>{{ task.priority }}</td>
+          <td>{{ task.assignee }}</td>
+          <td>
+            <a [routerLink]="['/edit-task', i]" class="edit-btn">Edit</a>
+            <button (click)="deleteTask(i)" class="delete-btn">Delete</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+
+  </table>
+
+</div>

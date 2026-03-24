@@ -1,0 +1,33 @@
+<div class="dashboard-page">
+  <div class="dashboard-header">
+    <h1>Dashboard</h1>
+    <p>TaskFlow yönetim paneline hoş geldin.</p>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <h3>Total Tasks</h3>
+      <p>{{ totalTasks }}</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Completed</h3>
+      <p>{{ completedTasks }}</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>In Progress</h3>
+      <p>{{ inProgressTasks }}</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Pending</h3>
+      <p>{{ pendingTasks }}</p>
+    </div>
+
+    <div class="chart-card">
+        <h3>Task Status Overview</h3>
+        <canvas id="taskChart"></canvas>
+    </div>
+  </div>
+</div>

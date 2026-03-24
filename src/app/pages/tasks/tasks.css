@@ -1,0 +1,78 @@
+.tasks-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tasks-page h1 {
+  margin: 0;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+.tasks-table th {
+  text-align: left;
+  padding: 14px;
+  background: #f3f4f6;
+  font-weight: 600;
+}
+
+.tasks-table td {
+  padding: 14px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.tasks-table tr:hover {
+  background: #f9fafb;
+}
+
+.add-task-btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.add-task-btn:hover {
+  background: #1d4ed8;
+}
+
+.edit-btn {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 6px 12px;
+  background: #10b981;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.edit-btn:hover {
+  background: #059669;
+}
+
+.delete-btn {
+  padding: 6px 12px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
